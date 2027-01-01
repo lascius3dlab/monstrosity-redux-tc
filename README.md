@@ -1,6 +1,6 @@
 # Monstrosity Redux TC
 
-A 2-tool, full-tool toolchanger built around the **Monstrosity Redux** toolhead for the Trianglelab CHC XL hotend. Each tool carries its own extruder. It is being designed for an AWD Duender (Ender 3 Max based).
+A 2-tool, full-tool toolchanger built around the [**Monstrosity Redux**](https://github.com/lascius3dlab/monstrosity-redux) toolhead for the Trianglelab CHC XL hotend. Each tool carries its own extruder. It is being designed for an AWD Duender (Ender 3 Max based).
 
 > **Status: work in progress (v4 CAD).** Parts and dimensions may change.
 
