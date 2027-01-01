@@ -4,7 +4,9 @@ A 2-tool, full-tool toolchanger built around the **Monstrosity Redux** toolhead 
 
 > **Status: work in progress (v4 CAD).** Parts and dimensions may change.
 
-![Printed parts](images/parts_overview.png)
+![CAD view of the toolchanger: one tool on the X gantry and one in the right dock](images/toolchanger_cad.png)
+
+*One tool on the gantry, one in the right dock. The printer frame and orange front motor mounts are shown for context and are not included.*
 
 ## Features
 
@@ -15,6 +17,8 @@ A 2-tool, full-tool toolchanger built around the **Monstrosity Redux** toolhead 
 - Cartographer probe on a separate, swappable bolt-on mount
 
 ## Printed parts
+
+![Printed parts](images/parts_overview.png)
 
 | Group | Part | Qty |
 |---|---|---|
