@@ -75,6 +75,10 @@ Quantities are counted from the CAD for two tools. Fasteners, heat-set inserts, 
 - `Cartographer_Mount` has a sealed internal cavity and is due to be reworked for stiffness.
 - The STEP for `Shuttle_MGN9H` has small surface errors. Its STL is repaired.
 
+## Support
+
+If you're feeling generous: [buymeacoffee.com/lascius3d](https://buymeacoffee.com/lascius3d)
+
 ## License
 
 Monstrosity Redux TC by lascius3dlab is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may print, share and remix it with credit, under the same license. **Commercial use, including selling the files or printed parts, is not allowed.** See `LICENSE`.
